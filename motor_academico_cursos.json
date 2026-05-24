@@ -1,0 +1,14 @@
+[
+  {
+    "id_curso": 1,
+    "nombre_curso": "Algebra Lineal",
+    "creditos": 3,
+    "profesor": "Gerardo Tole"
+  },
+  {
+    "id_curso": 2,
+    "nombre_curso": "Matemáticas Discretas",
+    "creditos": 3,
+    "profesor": "Carlos Peña"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id_estudiante": 1,
+    "nombre": "Juan Quintero",
+    "edad": 18,
+    "carrera": "Ingeniería de Sistemas"
+  },
+  {
+    "id_estudiante": 2,
+    "nombre": "Sebastián Cándia",
+    "edad": 19,
+    "carrera": "Ingeniería Industrial"
+  },
+  {
+    "id_estudiante": 3,
+    "nombre": "Ronaldo Alvarado",
+    "edad": 18,
+    "carrera": "Ingeniería Industrial"
+  }
+]
